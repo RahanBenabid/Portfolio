@@ -13,7 +13,7 @@
 
 @font-face {
   font-family: "sf-mono";
-  src: url("../resources/fonts/SF-Mono-Medium.otf");
+  src: url("../resources/fonts/SF-Mono-Regular.otf");
   font-display: swap;
 }
 
@@ -364,6 +364,168 @@ body {
   text-decoration: none;
 }
 
+#business-card {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  align-items: center;
+  color: var(
+    --font-on-dark,
+    #cccccc
+  ); /* fallback: the variable wasn't defined in what you sent */
+  background-color: #0f1515;
+  margin: 10px;
+  min-width: auto;
+  max-width: 350px;
+  border: solid #212320 0.5px;
+  border-radius: 12px;
+  font-size: 12px;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.45);
+  -webkit-font-smoothing: antialiased;
+}
+
+#inner-business-card {
+  border-radius: 12px;
+  border: solid #575d56 0.5px;
+  width: auto;
+  height: auto;
+}
+
+#inner-business-card > * {
+  padding: 2px;
+}
+
+#window-title {
+  background-color: #1b1f1e;
+  font-weight: 500;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 7px 7px 0 0;
+}
+
+#window-control {
+  display: flex;
+  gap: 6px;
+}
+
+.window-button {
+  height: 12px;
+  width: 12px;
+  border-radius: 100px;
+  box-shadow: inset 0 0 0 0.5px rgb(0 0 0 / 0.25);
+}
+
+#red-button {
+  background-color: #e95438;
+}
+#yellow-button {
+  background-color: #e79f33;
+}
+#green-button {
+  background-color: #80b332;
+}
+
+#window-toolbar {
+  background-color: #161a19;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 8px;
+}
+
+#window-toolbar > img {
+  width: 12px;
+  margin: 4px;
+}
+
+#window-code {
+  font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+  line-height: 1.7;
+  display: flex;
+  color: #cccccc;
+  overflow: hidden;
+  padding: 10px;
+  border-radius: 0 0 7px 7px;
+}
+
+#window-code table {
+  flex: 1;
+  border-collapse: collapse; /* default 2px cell spacing was cutting the gutter into stripes */
+}
+
+.editor-lines {
+  background-color: #0e1414;
+  padding: 0 8px;
+  text-align: right;
+  color: #6f776e;
+  user-select: none;
+}
+
+.editor-code {
+  padding-left: 10px;
+  padding-right: 10px;
+  width: 100%;
+  white-space: nowrap;
+}
+
+#my-mail {
+  color: #e2d477 !important;
+}
+
+.key {
+  color: #da9e8d;
+}
+
+.value {
+  color: #e2d477;
+}
+
+.bool {
+  color: #7fb5d6;
+}
+
+a.value {
+  text-decoration: none;
+}
+a.value:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Shiny Effects */
+/* shine sweep */
+#inner-business-card {
+  position: relative;
+  overflow: hidden;
+}
+
+#inner-business-card::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 50%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(255 255 255 / 0.25),
+    transparent
+  );
+  transform: translateX(-150%) skewX(-20deg);
+  animation: shine 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-150%) skewX(-20deg);
+  }
+  12%,
+  100% {
+    transform: translateX(300%) skewX(-20deg);
+  }
+}
+
 /* Wavy lines */
 .wavy-line {
   margin: 25px 0px;
@@ -401,6 +563,7 @@ footer > p {
   max-width: var(--max-width-hf);
   margin-inline: auto;
   margin-block: 0;
+  margin-top: 40px;
   padding-block: 2ex;
   border-top: solid var(--border-light) 1px;
   color: var(--font-light);
