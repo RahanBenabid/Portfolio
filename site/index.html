@@ -376,6 +376,7 @@
       <section id="more-of-me">
         <h2 class="section-header">
           <img src="resources/svg/wave.svg" alt="" aria-hidden="true">
+          About Me
         </h2>
         <div id="essay-on-me">
           <p> Where's inspiration when you need it? </p>
@@ -401,69 +402,79 @@
           </p>
           <p> How hirable do I sound right now? </p>
         </div>
-        <!-- Business Card -->
-        <div id="business-card">
-          <div id="inner-business-card">
-            <div id="window-title">
-              <div id="window-control">
-                <div class="window-button" id="red-button"></div>
-                <div class="window-button" id="yellow-button"></div>
-                <div class="window-button" id="green-button"></div>
+        <div id="cards">
+          <!-- Business Card -->
+          <div id="business-card">
+            <div id="inner-business-card">
+              <div id="window-title">
+                <div id="window-control">
+                  <div class="window-button" id="red-button"></div>
+                  <div class="window-button" id="yellow-button"></div>
+                  <div class="window-button" id="green-button"></div>
+                </div>
+                <div>Business Card.json</div>
               </div>
-              <div>Business Card.json</div>
+              <div id="window-toolbar">
+                <img src="resources/svg/double-file.svg" alt="">
+                <img src="resources/svg/download.svg" alt="">
+                <img src="resources/svg/curlybraces.svg" alt="">
+                <img src="resources/svg/folder.svg" alt="">
+              </div>
+              <div id="window-code">
+                <table>
+                  <tr>
+                    <td class="editor-lines">1</td>
+                    <td class="editor-code">{</td>
+                  </tr>
+                  <tr>
+                    <td class="editor-lines">2</td>
+                    <td class="editor-code">
+                      &emsp;<span class="key">"name"</span>:
+                      <span class="value">"rahan"</span>,
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="editor-lines">3</td>
+                    <td class="editor-code">
+                      &emsp;<span class="key">"email"</span>:
+                      <a
+                        class="value"
+                        id="my-mail"
+                        href="mailto:rahannadime@icloud.com"
+                      >
+                        "rahannadime@icloud.com"</a
+                      >,
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="editor-lines">4</td>
+                    <td class="editor-code"
+                      >&emsp;<span class="key">"role"</span>:
+                      <span class="value">"Software Engineer"</span>,
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="editor-lines">5</td>
+                    <td class="editor-code">
+                      &emsp;<span class="key">"burned_out"</span>:
+                      <span class="bool">true</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="editor-lines">6</td>
+                    <td class="editor-code">}</td>
+                  </tr>
+                </table>
+              </div>
             </div>
-            <div id="window-toolbar">
-              <img src="resources/svg/double-file.svg" alt="">
-              <img src="resources/svg/download.svg" alt="">
-              <img src="resources/svg/curlybraces.svg" alt="">
-              <img src="resources/svg/folder.svg" alt="">
-            </div>
-            <div id="window-code">
-              <table>
-                <tr>
-                  <td class="editor-lines">1</td>
-                  <td class="editor-code">{</td>
-                </tr>
-                <tr>
-                  <td class="editor-lines">2</td>
-                  <td class="editor-code">
-                    &emsp;<span class="key">"name"</span>:
-                    <span class="value">"rahan"</span>,
-                  </td>
-                </tr>
-                <tr>
-                  <td class="editor-lines">3</td>
-                  <td class="editor-code">
-                    &emsp;<span class="key">"email"</span>:
-                    <a
-                      class="value"
-                      id="my-mail"
-                      href="mailto:rahannadime@icloud.com"
-                    >
-                      "rahannadime@icloud.com"</a
-                    >,
-                  </td>
-                </tr>
-                <tr>
-                  <td class="editor-lines">4</td>
-                  <td class="editor-code"
-                    >&emsp;<span class="key">"role"</span>:
-                    <span class="value">"Software Engineer"</span>,
-                  </td>
-                </tr>
-                <tr>
-                  <td class="editor-lines">5</td>
-                  <td class="editor-code">
-                    &emsp;<span class="key">"burned_out"</span>:
-                    <span class="bool">true</span>
-                  </td>
-                </tr>
-                <tr>
-                  <td class="editor-lines">6</td>
-                  <td class="editor-code">}</td>
-                </tr>
-              </table>
-            </div>
+          </div>
+
+          <!-- Coordinates -->
+          <div id="map-card">
+            <img src="resources/img/world-map.jpg" alt="">
+            <h2>ROUEN,<br>FRANCE</h2>
+            <p>49.4432° N, 1.0993° E</p>
+            <p class="tz">- GMT+1</p>
           </div>
         </div>
       </section>
