@@ -110,6 +110,10 @@ body {
   overflow-wrap: break-word;
 }
 
+a {
+  text-decoration: none;
+}
+
 #header-wrapper {
   /* backdrop-filter: blur(40px); */
   background-color: var(--sepia-custom);
@@ -133,7 +137,6 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
-  text-decoration: none;
   color: var(--font-default);
 }
 
@@ -145,7 +148,6 @@ body {
   font-size: 16px;
   font-weight: 600;
   color: var(--font-default);
-  text-decoration: none;
   margin: 0 10px;
 }
 
@@ -160,8 +162,8 @@ body {
 }
 
 #jump-down {
-  text-decoration: none;
   color: var(--font-default);
+  text-shadow: var(--custom-shadow);
 }
 
 .intro-memoji img {
@@ -290,7 +292,6 @@ body {
 
 .card-description a {
   color: var(--font-default);
-  text-decoration: none;
 }
 
 /* stinky projects */
@@ -367,6 +368,18 @@ body {
 #essay-on-me a {
   color: var(--font-default);
   text-shadow: var(--custom-shadow);
+}
+
+small {
+  color: var(--font-light-darker);
+}
+
+#fun-fact a {
+  color: var(--font-light-darker);
+}
+
+#fun-fact > a:hover {
+  text-decoration: underline;
 }
 
 /* CARDS */
@@ -501,9 +514,6 @@ body {
   color: #7fb5d6;
 }
 
-a.value {
-  text-decoration: none;
-}
 a.value:hover {
   text-decoration: underline;
   text-underline-offset: 2px;
