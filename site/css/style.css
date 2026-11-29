@@ -482,7 +482,11 @@ body {
 }
 
 #my-mail {
-  color: #e2d477 !important;
+  /* color: #e2d477 !important; */
+  text-shadow:
+    0 0 5px rgba(226, 212, 119, 0.6),
+    0 0 15px rgba(226, 212, 119, 0.4),
+    0 0 30px rgba(226, 212, 119, 0.2);
 }
 
 .key {
@@ -523,7 +527,7 @@ a.value:hover {
     transparent
   );
   transform: translateX(-150%) skewX(-20deg);
-  animation: shine 6s ease-in-out infinite;
+  animation: shine 4s ease-in-out infinite;
   pointer-events: none;
 }
 
@@ -640,6 +644,10 @@ a.value:hover {
 
 #map-card p.tz {
   color: #b266ff;
+  text-shadow:
+    0 0 6px rgba(178, 102, 255, 0.75),
+    0 0 16px rgba(178, 102, 255, 0.45),
+    0 0 36px rgba(178, 102, 255, 0.25);
 }
 
 /* Wavy lines */
