@@ -776,3 +776,17 @@ footer > p {
     transition: none;
   }
 }
+
+@media (max-width: 640px) {
+  #cards {
+    flex-direction: column;
+  }
+  #business-card {
+    max-width: none;
+  }
+  #map-card {
+    flex: none;
+    height: 220px;
+    margin: 0 10px 10px;
+  }
+}
