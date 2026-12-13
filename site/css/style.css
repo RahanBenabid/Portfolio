@@ -216,6 +216,12 @@ small,
   text-shadow: var(--shadow-soft);
 }
 
+#intro h1 img {
+  display: block;
+  width: min(100%, 7rem);
+  height: auto;
+}
+
 /* PROJECTS */
 
 #main-projects {
@@ -440,7 +446,7 @@ small,
   margin-bottom: 30px;
 }
 
-#fun-fact > a:hover {
+#essay-on-me a:hover {
   text-decoration: underline;
 }
 
